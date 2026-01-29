@@ -1,0 +1,35 @@
+#game-container {
+    width: 600px;
+    height: 200px;
+    border-bottom: 2px solid black;
+    position: relative;
+    overflow: hidden; /* This hides cacti when they leave the area */
+}
+
+#dino {
+    width: 40px;
+    height: 40px;
+    background-color: grey;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+}
+
+.cactus {
+    width: 20px;
+    height: 40px;
+    background-color: red;
+    position: absolute;
+    bottom: 0;
+    right: -20px; /* Start off-screen to the right */
+}
+.animate-jump {
+    animation: jump 0.5s linear;
+}
+
+@keyframes jump {
+    0% { bottom: 0; }
+    30% { bottom: 100px; }
+    70% { bottom: 100px; }
+    100% { bottom: 0; }
+}
